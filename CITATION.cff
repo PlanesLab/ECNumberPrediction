@@ -19,3 +19,21 @@ repository-code: "https://github.com/PlanesLab/ECNumberPrediction"
 license: MIT
 version: 1.0.0
 date-released: "2026-09-08"
+preferred-citation:
+  type: article
+  title: "A systematic review of EC number prediction algorithms based on reaction chemical structures"
+  authors:
+    - family-names: Arcagni
+      given-names: Josefina
+    - family-names: Carbonell
+      given-names: Pablo
+    - family-names: Martin
+      given-names: Hector
+    - family-names: Planes
+      given-names: Francisco J.
+    - family-names: Blasco
+      given-names: Telmo
+  journal: Bioinformatics
+  year: 2026
+  start: btag834
+  doi: "10.1093/bioinformatics/btag834"
